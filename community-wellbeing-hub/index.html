@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find local wellbeing services, community activities and support.">
+    <title>Community Wellbeing Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">Wellbeing<span>Hub</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="news.html">Community News</a></li>
+            <li><a href="contact.html">Contact our support team</a></li>
+            <li class="nav-register-item"><a href="register.html">Register</a></li>
+        </ul>
+
+        <a href="register.html" class="nav-button">Register</a>
+    </nav>
+</header>
+
+    <main>
+
+        <!-- Hero section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow">YOUR LOCAL COMMUNITY HUB</p>
+
+                <h1>Find support.<br>Feel connected.</h1>
+
+                <p class="hero-description">
+                    Discover local wellbeing services, activities
+                    and community support. There is something
+                    for everyone.
+                </p>
+
+                <form class="search-form" id="searchForm">
+                    <label class="sr-only" for="serviceSearch">
+                        Search for services
+                    </label>
+
+                    <input
+                        type="search"
+                        id="serviceSearch"
+                        placeholder="Search for a service or activity..."
+                    >
+
+                    <button type="submit">Search</button>
+                </form>
+
+                <p id="searchMessage" class="search-message"
+                   aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="section container" id="services">
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE OUR SERVICES</p>
+                <h2>How can we support you?</h2>
+                <p>Explore services designed to support your wellbeing.</p>
+            </div>
+
+            <div class="service-grid">
+
+                <a href="services.html#mental-health" class="service-card">
+                    <div class="service-icon">♡</div>
+                    <h3>Mental Health</h3>
+                    <p>Find emotional support, counselling information
+                       and local support groups.</p>
+                    <span>Explore services →</span>
+                </a>
+
+                <a href="services.html#physical-activity" class="service-card">
+                    <div class="service-icon">✚</div>
+                    <h3>Physical Activity</h3>
+                    <p>Discover walking groups, fitness sessions
+                       and healthy activities.</p>
+                    <span>Explore services →</span>
+                </a>
+
+                <a href="services.html#family-support" class="service-card">
+                    <div class="service-icon">⌂</div>
+                    <h3>Family Support</h3>
+                    <p>Explore family services, caregiver support
+                       and community assistance.</p>
+                    <span>Explore services →</span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Upcoming Events -->
+        <section class="section events-section" id="events">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">GET INVOLVED</p>
+                    <h2>Upcoming community events</h2>
+                    <p>Meet people, learn something new and stay active.</p>
+                </div>
+
+                <div class="event-grid">
+
+                    <article class="event-card">
+                        <div class="event-date">EVENT 01</div>
+                        <div class="event-content">
+                            <h3>Community Walking Group</h3>
+                            <p>A friendly walking activity for local residents.</p>
+                            <a href="events.html">View event details →</a>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-date">EVENT 02</div>
+                        <div class="event-content">
+                            <h3>Free Fitness and Yoga</h3>
+                            <p>Enjoy gentle exercise and improve your wellbeing.</p>
+                            <a href="events.html">View event details →</a>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-date">EVENT 03</div>
+                        <div class="event-content">
+                            <h3>Wellbeing Workshop</h3>
+                            <p>Learn practical ways to support a healthy lifestyle.</p>
+                            <a href="events.html">View event details →</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <a href="events.html" class="text-link">View all events →</a>
+            </div>
+        </section>
+
+        <!-- Community news -->
+        <section class="section container">
+            <div class="section-heading">
+                <p class="eyebrow">OUR COMMUNITY</p>
+                <h2>Stories that bring us together</h2>
+                <p>Discover community activities, achievements and updates.</p>
+            </div>
+
+            <div class="news-box">
+                <h3>Every connection makes a difference.</h3>
+                <p>Our community hub brings people together through
+                   activities, support and shared experiences.</p>
+                <a href="news.html" class="text-link">Read community stories →</a>
+            </div>
+        </section>
+
+        <!-- Contact call to action -->
+        <section class="contact-banner">
+            <div class="container contact-content">
+                <div>
+                    <h2>Need help finding the right support?</h2>
+                    <p>Our team is here to help you find the information you need.</p>
+                </div>
+                <a href="contact.html" class="contact-button">Contact us</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="index.html" class="logo footer-logo">
+                Wellbeing<span>Hub</span>
+            </a>
+
+            <p>Supporting a healthier and more connected community.</p>
+            <p class="copyright">© 2026 Community Wellbeing Hub</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration | WellbeingHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">Wellbeing<span>Hub</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="news.html">Community News</a></li>
+            <li><a href="contact.html">Contact our support team</a></li>
+            <li class="nav-register-item"><a href="register.html" aria-current="page">Register</a></li>
+        </ul>
+
+        <a href="register.html" class="nav-button" aria-current="page">Register</a>
+    </nav>
+</header>
+
+
+    <!-- Registration Introduction -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Event Registration</h1>
+            <p>Join our community activities. Complete the form below to register.</p>
+        </div>
+    </section>
+
+
+    <!-- Registration Form -->
+    <main class="registration-section">
+        <div class="container">
+
+            <div class="registration-card">
+
+                <h2>Register for an Event</h2>
+
+                <p>Please provide your details below.</p>
+
+                <form id="registrationForm">
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            autocomplete="tel">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="event">Select an Event *</label>
+                        <select id="event" name="event" required>
+                            <option value="">Choose an event</option>
+                            <option value="Community Walking Group">
+                                Community Walking Group
+                            </option>
+                            <option value="Free Fitness and Yoga">
+                                Free Fitness and Yoga
+                            </option>
+                            <option value="Community Wellbeing Workshop">
+                                Community Wellbeing Workshop
+                            </option>
+                            <option value="Community Lunch and Social Meetup">
+                                Community Lunch and Social Meetup
+                            </option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="accessibility">Accessibility Requirements</label>
+                        <textarea
+                            id="accessibility"
+                            name="accessibility"
+                            rows="4"
+                            placeholder="Tell us if you need any accessibility support (optional)">
+                        </textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="3"
+                            placeholder="Any additional information? (optional)">
+                        </textarea>
+                    </div>
+
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="agreement" required>
+                        <label for="agreement">
+                            I confirm that the information provided is correct.
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Submit Registration
+                    </button>
+
+                    <p id="registrationMessage"
+                        class="registration-message"
+                        aria-live="polite"></p>
+
+                </form>
+
+                <p class="form-note">
+                    This is a demonstration form for the website prototype.
+                    It does not send or store registrations on a server.
+                </p>
+
+            </div>
+
+        </div>
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="index.html" class="logo footer-logo">
+                Wellbeing<span>Hub</span>
+            </a>
+            <p>Supporting a healthier and more connected community.</p>
+            <p class="copyright">© 2026 Community Wellbeing Hub</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

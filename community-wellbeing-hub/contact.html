@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | WellbeingHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">Wellbeing<span>Hub</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="news.html">Community News</a></li>
+            <li><a href="contact.html" aria-current="page">Contact our support team</a></li>
+            <li class="nav-register-item"><a href="register.html">Register</a></li>
+        </ul>
+
+        <a href="register.html" class="nav-button">Register</a>
+    </nav>
+</header>
+
+
+    <!-- PAGE INTRODUCTION -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>We're Here to Help</h1>
+            <p>
+                Have a question or need support?
+                Get in touch with our community wellbeing team.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- CONTACT INFORMATION -->
+    <main>
+
+        <section class="contact-details-section">
+            <div class="container">
+
+                <h2>Get in Touch</h2>
+
+                <p class="section-description">
+                    Choose the contact option that works best for you.
+                </p>
+
+                <div class="contact-details-grid">
+
+                    <article class="contact-detail-card">
+                        <div class="contact-icon">✉</div>
+                        <h3>Email Support</h3>
+                        <p>
+                            Send us your questions and enquiries.
+                        </p>
+                        <a href="mailto:info@communitywellbeinghub.com">
+                            info@communitywellbeinghub.com
+                        </a>
+                    </article>
+
+                    <article class="contact-detail-card">
+                        <div class="contact-icon">☎</div>
+                        <h3>Phone Support</h3>
+                        <p>
+                            Speak with our team for assistance.
+                        </p>
+                        <a href="tel:+441234567890">
+                            +44 1234 567890
+                        </a>
+                    </article>
+
+                    <article class="contact-detail-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Visit Us</h3>
+                        <p>
+                            Community Wellbeing Centre.
+                            Contact us to confirm the address.
+                        </p>
+                        <span>Local Community Centre</span>
+                    </article>
+
+                </div>
+
+                <p class="sample-note">
+                    Note: Contact details shown are demonstration information
+                    for this prototype, not verified real contact details.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT FORM -->
+        <section class="contact-form-section">
+            <div class="container">
+
+                <div class="contact-form-card">
+
+                    <h2>Send Us a Message</h2>
+
+                    <p>
+                        Complete the form below and tell us how we can help.
+                    </p>
+
+                    <form id="contactForm">
+
+                        <div class="form-group">
+                            <label for="contactName">Full Name *</label>
+                            <input
+                                type="text"
+                                id="contactName"
+                                name="name"
+                                placeholder="Enter your name"
+                                autocomplete="name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address *</label>
+                            <input
+                                type="email"
+                                id="contactEmail"
+                                name="email"
+                                placeholder="Enter your email"
+                                autocomplete="email"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactSubject">What is your enquiry about? *</label>
+                            <select id="contactSubject" name="subject" required>
+                                <option value="">Select a topic</option>
+                                <option value="Mental health support">Mental health support</option>
+                                <option value="Physical activities">Physical activities</option>
+                                <option value="Family support">Family support</option>
+                                <option value="Event registration">Event registration</option>
+                                <option value="General enquiry">General enquiry</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">Your Message *</label>
+                            <textarea
+                                id="contactMessage"
+                                name="message"
+                                rows="5"
+                                placeholder="Write your message here..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">
+                            Send Message
+                        </button>
+
+                        <p id="contactFormMessage"
+                            class="registration-message"
+                            aria-live="polite"></p>
+
+                    </form>
+
+                    <p class="form-note">
+                        This is a demonstration contact form.
+                        Messages are not sent or stored.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo footer-logo">
+                Wellbeing<span>Hub</span>
+            </a>
+
+            <p>Supporting a healthier and more connected community.</p>
+
+            <p class="copyright">
+                © 2026 Community Wellbeing Hub
+            </p>
+
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
