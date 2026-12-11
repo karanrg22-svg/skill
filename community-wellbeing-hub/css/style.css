@@ -251,7 +251,8 @@ a {
     background: #EFF4F0;
 }
 
-.events-section .section-heading > p:not(.eyebrow) {
+.events-section .section-heading > p:not(.eyebrow),
+.calendar-section .section-heading > p:not(.eyebrow) {
     color: #333333;
 }
 
