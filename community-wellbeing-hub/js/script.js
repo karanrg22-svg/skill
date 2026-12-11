@@ -19,8 +19,108 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     // =====================================
-    // 2. HOMEPAGE SERVICE SEARCH
+    // 2. HOMEPAGE SITE SEARCH
     // =====================================
+    // Searches the titles and descriptions of the site's own content, so
+    // the results do not depend on a hand-picked list of trigger words.
+
+    const searchIndex = [
+        { title: "Mental Health Support", url: "services.html#mental-health",
+          text: "emotional wellbeing support groups counselling information stress management workshops crisis support services" },
+        { title: "Physical Activity", url: "services.html#physical-activity",
+          text: "stay active health walking groups fitness sessions gentle exercise yoga nutrition healthy lifestyle workshops" },
+        { title: "Family and Community Support", url: "services.html#family-support",
+          text: "families caregivers carers support groups community lunches social activities volunteering opportunities" },
+        { title: "Community Walking Group", url: "events.html",
+          text: "event friendly group walk gentle physical activity 5 December Community Park free" },
+        { title: "Free Fitness and Yoga Session", url: "events.html",
+          text: "event gentle exercise session movement healthy lifestyle 8 December Community Hall free seated options" },
+        { title: "Community Wellbeing Workshop", url: "events.html",
+          text: "event workshop managing stress emotional wellbeing 12 December Community Centre free" },
+        { title: "Community Lunch and Social Meetup", url: "events.html",
+          text: "event meet residents share a meal gathering 15 December Community Hall free dietary requirements" },
+        { title: "Events calendar", url: "events.html",
+          text: "upcoming events calendar dates schedule plan ahead filter category" },
+        { title: "Register for an event", url: "register.html",
+          text: "registration sign up book booking join form details accessibility requirements" },
+        { title: "Contact our support team", url: "contact.html",
+          text: "contact get in touch help question enquiry message form" },
+        { title: "Phone support", url: "contact.html",
+          text: "telephone call ring speak with our team phone number assistance" },
+        { title: "Email support", url: "contact.html",
+          text: "email address send questions enquiries" },
+        { title: "Visit us", url: "contact.html",
+          text: "community wellbeing centre address location where find us" },
+        { title: "Community news and stories", url: "news.html",
+          text: "latest community updates stories news articles success stories" },
+        { title: "Walking Together, Staying Healthy", url: "news.html",
+          text: "story walking groups stay active meet new people outdoors" },
+        { title: "Creating Space for Mental Wellbeing", url: "news.html",
+          text: "story supportive conversations feel less alone loneliness" },
+        { title: "Bringing Neighbours Together", url: "news.html",
+          text: "story community lunches social activities make friends neighbours" }
+    ];
+
+    // Spelling variants only; the searchable content is the index above.
+    const spellingVariants = {
+        counseling: "counselling", counselor: "counselling",
+        carer: "caregiver", carers: "caregivers", caregiver: "carers",
+        "well-being": "wellbeing", signup: "sign up", telephone: "phone",
+        mobile: "phone", lonely: "alone", anxiety: "stress",
+        depression: "mental", therapy: "counselling"
+    };
+
+    function normaliseWords(text) {
+        return text.toLowerCase().replace(/[^a-z0-9\s-]/g, " ")
+            .split(/\s+/).filter(function (w) { return w.length > 1; });
+    }
+
+    // True when the words are equal, share a prefix, or differ by one letter
+    function wordMatches(queryWord, indexWord) {
+        if (indexWord.indexOf(queryWord) === 0 ||
+            queryWord.indexOf(indexWord) === 0 && indexWord.length >= 4) {
+            return true;
+        }
+        if (queryWord.length < 5 || Math.abs(queryWord.length - indexWord.length) > 1) {
+            return false;
+        }
+        let i = 0, j = 0, edits = 0;
+        while (i < queryWord.length && j < indexWord.length) {
+            if (queryWord[i] === indexWord[j]) { i++; j++; continue; }
+            if (++edits > 1) { return false; }
+            if (queryWord.length > indexWord.length) { i++; }
+            else if (queryWord.length < indexWord.length) { j++; }
+            else { i++; j++; }
+        }
+        return edits + (queryWord.length - i) + (indexWord.length - j) <= 1;
+    }
+
+    function searchSite(query) {
+        let words = [];
+        if (/what'?s on/i.test(query)) { words.push("events"); }
+        normaliseWords(query).forEach(function (w) {
+            words.push(w);
+            if (spellingVariants[w]) {
+                words = words.concat(normaliseWords(spellingVariants[w]));
+            }
+        });
+
+        return searchIndex.map(function (entry) {
+            const titleWords = normaliseWords(entry.title);
+            const textWords = normaliseWords(entry.text);
+            let score = 0;
+            words.forEach(function (w) {
+                if (titleWords.some(function (t) { return wordMatches(w, t); })) {
+                    score += 3;
+                } else if (textWords.some(function (t) { return wordMatches(w, t); })) {
+                    score += 1;
+                }
+            });
+            return { entry: entry, score: score };
+        }).filter(function (r) { return r.score > 0; })
+          .sort(function (a, b) { return b.score - a.score; })
+          .slice(0, 5);
+    }
 
     const searchForm = document.getElementById("searchForm");
     const serviceSearch = document.getElementById("serviceSearch");
@@ -28,10 +128,16 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (searchForm && serviceSearch && searchMessage) {
 
+        const searchResults = document.createElement("ul");
+        searchResults.id = "searchResults";
+        searchResults.className = "search-results";
+        searchMessage.insertAdjacentElement("afterend", searchResults);
+
         searchForm.addEventListener("submit", function (event) {
             event.preventDefault();
+            searchResults.innerHTML = "";
 
-            const query = serviceSearch.value.trim().toLowerCase();
+            const query = serviceSearch.value.trim();
 
             if (!query) {
                 searchMessage.textContent =
@@ -40,53 +146,27 @@ document.addEventListener("DOMContentLoaded", function () {
                 return;
             }
 
-            // Each entry: the page to open and the words that lead there.
-            // Specific destinations come before the broad "community" term.
-            const searchTargets = [
-                { url: "register.html",
-                  words: ["register", "registration", "sign up", "signup",
-                          "book", "booking", "join", "enrol"] },
-                { url: "contact.html",
-                  words: ["contact", "phone", "telephone", "call", "ring",
-                          "email", "address", "visit", "help", "enquiry",
-                          "support team", "number"] },
-                { url: "news.html",
-                  words: ["news", "stories", "story", "update", "article"] },
-                { url: "services.html#mental-health",
-                  words: ["mental", "counselling", "counseling", "stress",
-                          "anxiety", "depression", "emotional", "crisis",
-                          "talk", "therapy", "wellbeing", "well-being",
-                          "mind", "lonely", "loneliness"] },
-                { url: "services.html#physical-activity",
-                  words: ["fitness", "yoga", "walk", "exercise", "gym",
-                          "active", "activity", "sport", "nutrition",
-                          "healthy", "health", "diet"] },
-                { url: "events.html",
-                  words: ["event", "events", "calendar", "workshop",
-                          "session", "class", "lunch", "meetup", "social",
-                          "what's on", "whats on", "date", "when"] },
-                { url: "services.html#family-support",
-                  words: ["family", "families", "caregiver", "carer",
-                          "child", "children", "parent", "volunteer",
-                          "community", "support", "service", "services"] }
-            ];
+            const results = searchSite(query);
 
-            const match = searchTargets.find(function (target) {
-                // Match at the start of a word, so "walk" finds "walking"
-                // but "ring" does not match "volunteering".
-                return target.words.some(function (word) {
-                    return new RegExp("\\b" + word).test(query);
-                });
-            });
-
-            if (match) {
-                window.location.href = match.url;
-            } else {
+            if (results.length === 0) {
                 searchMessage.textContent =
-                    "No matching result found. Try a word such as " +
-                    "mental health, fitness, events, register or phone, " +
-                    "or choose a category below.";
+                    "No results for “" + query + "”. Try a different " +
+                    "word, or choose a category below.";
+                return;
             }
+
+            searchMessage.textContent = results.length === 1
+                ? "1 result for “" + query + "”:"
+                : results.length + " results for “" + query + "”:";
+
+            results.forEach(function (r) {
+                const li = document.createElement("li");
+                const link = document.createElement("a");
+                link.href = r.entry.url;
+                link.textContent = r.entry.title;
+                li.appendChild(link);
+                searchResults.appendChild(li);
+            });
         });
     }
 
