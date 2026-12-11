@@ -40,31 +40,52 @@ document.addEventListener("DOMContentLoaded", function () {
                 return;
             }
 
-            if (
-                query.includes("mental") ||
-                query.includes("counselling") ||
-                query.includes("stress")
-            ) {
-                window.location.href = "services.html#mental-health";
-            }
-            else if (
-                query.includes("fitness") ||
-                query.includes("yoga") ||
-                query.includes("walking") ||
-                query.includes("exercise")
-            ) {
-                window.location.href = "services.html#physical-activity";
-            }
-            else if (
-                query.includes("family") ||
-                query.includes("caregiver") ||
-                query.includes("community")
-            ) {
-                window.location.href = "services.html#family-support";
-            }
-            else {
+            // Each entry: the page to open and the words that lead there.
+            // Specific destinations come before the broad "community" term.
+            const searchTargets = [
+                { url: "register.html",
+                  words: ["register", "registration", "sign up", "signup",
+                          "book", "booking", "join", "enrol"] },
+                { url: "contact.html",
+                  words: ["contact", "phone", "telephone", "call", "ring",
+                          "email", "address", "visit", "help", "enquiry",
+                          "support team", "number"] },
+                { url: "news.html",
+                  words: ["news", "stories", "story", "update", "article"] },
+                { url: "services.html#mental-health",
+                  words: ["mental", "counselling", "counseling", "stress",
+                          "anxiety", "depression", "emotional", "crisis",
+                          "talk", "therapy", "wellbeing", "well-being",
+                          "mind", "lonely", "loneliness"] },
+                { url: "services.html#physical-activity",
+                  words: ["fitness", "yoga", "walk", "exercise", "gym",
+                          "active", "activity", "sport", "nutrition",
+                          "healthy", "health", "diet"] },
+                { url: "events.html",
+                  words: ["event", "events", "calendar", "workshop",
+                          "session", "class", "lunch", "meetup", "social",
+                          "what's on", "whats on", "date", "when"] },
+                { url: "services.html#family-support",
+                  words: ["family", "families", "caregiver", "carer",
+                          "child", "children", "parent", "volunteer",
+                          "community", "support", "service", "services"] }
+            ];
+
+            const match = searchTargets.find(function (target) {
+                // Match at the start of a word, so "walk" finds "walking"
+                // but "ring" does not match "volunteering".
+                return target.words.some(function (word) {
+                    return new RegExp("\\b" + word).test(query);
+                });
+            });
+
+            if (match) {
+                window.location.href = match.url;
+            } else {
                 searchMessage.textContent =
-                    "No matching service found. Please try another keyword.";
+                    "No matching result found. Try a word such as " +
+                    "mental health, fitness, events, register or phone, " +
+                    "or choose a category below.";
             }
         });
     }
