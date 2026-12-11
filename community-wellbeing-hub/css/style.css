@@ -251,6 +251,10 @@ a {
     background: #EFF4F0;
 }
 
+.events-section .section-heading > p:not(.eyebrow) {
+    color: #333333;
+}
+
 .event-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -350,12 +354,13 @@ a {
     text-align: center;
 }
 
-.footer-logo {
+.footer-logo,
+.footer-logo span {
     color: var(--white);
 }
 
 .footer p {
-    color: #D6E7DF;
+    color: var(--white);
     margin-top: 10px;
     font-size: 14px;
 }
@@ -437,18 +442,25 @@ input:focus-visible {
 /* Services page */
 .page-hero {
     background: var(--light-green);
+    color: #3C3A3A;
     padding: 65px 0;
     text-align: center;
 }
 
+.page-hero p,
+.page-hero span,
+.page-hero small {
+    color: #3C3A3A;
+}
+
 .page-hero h1 {
-    color: var(--dark-green);
+    color: #3C3A3A;
     font-size: clamp(30px, 5vw, 44px);
     margin-bottom: 15px;
 }
 
 .page-hero p:last-child {
-    color: var(--muted);
+    color: #3C3A3A;
     max-width: 650px;
     margin: auto;
 }
@@ -1133,51 +1145,7 @@ input:focus-visible {
         min-height: 180px;
     }
 }
-/* Accessibility: improve text contrast */
 
-/* Page introduction */
-.page-hero p {
-    color: #25352F;
-}
-
-/* Footer text */
-.footer-content p,
-.footer-content .copyright {
-    color: #FFFFFF;
-}
-/* Accessibility fixes for Services page */
-
-/* Improve introductory text contrast */
-.page-hero p {
-    color: #FFFFFF;
-}
-
-/* Improve footer logo contrast */
-.footer .footer-logo {
-    color: #FFFFFF;
-}
-
-.footer .footer-logo span {
-    color: #FFFFFF;
-}
-/* Accessibility fix: Community News hero paragraph */
-.news-hero p {
-    color: #FFFFFF !important;
-}
-/* Accessibility: Services page hero text contrast */
-.page-hero {
-    color: #302c2c;
-}
-
-.page-hero h1,
-.page-hero p,
-.page-hero span,
-.page-hero small {
-    color: #3c3a3a !important;
-}
-.events-section .section-heading > p:not(.eyebrow) {
-    color: #333333;
-}
 /* Register link inside the mobile menu: the header Register button is hidden at 800px and below */
 .nav-register-item {
     display: none;
