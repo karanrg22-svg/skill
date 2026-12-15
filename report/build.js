@@ -47,7 +47,7 @@ add(...C.strat.map(t=>P(t)));
 add(H("2.3 Hypotheses, research agenda and dissemination",HeadingLevel.HEADING_2),...C.agenda.map(t=>P(t)));
 add(H("2.4 Emerging trends and risks",HeadingLevel.HEADING_2),...C.trends.map(t=>P(t)));
 add(H("2.5 Implementation, monitoring and evaluation",HeadingLevel.HEADING_2),...C.impl.map(t=>P(t)));
-add(H("2.6 Conclusion",HeadingLevel.HEADING_2),...C.concl.map(t=>P(t)));
+add(H("2.6 Conclusion and reflection",HeadingLevel.HEADING_2),...C.concl.map(t=>P(t)));
 const bodyWords=words;
 add(new Paragraph({children:[new d.PageBreak()]}));
 add(new Paragraph({heading:HeadingLevel.HEADING_1,children:[new TextRun("References")]}));

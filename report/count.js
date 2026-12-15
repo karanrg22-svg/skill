@@ -2,13 +2,14 @@ const C=require('./content.js');
 const w=s=>s.trim().split(/\s+/).filter(Boolean).length;
 const arr=a=>a.reduce((n,s)=>n+w(s),0);
 const tab=t=>arr(t.head)+t.rows.flat().reduce((n,s)=>n+w(s),0)+(t.note?w(t.note):0);
-const r={
-intro:arr(C.intro),method:arr(C.method),
-t1:tab(C.t1),profile:arr(C.profile),fig1cap:w(C.fig1cap),
-qual:arr(C.qual),std:arr(C.std),eth:arr(C.eth),
-f2:tab(C.f2)+w(C.f2cap),challenges:arr(C.challenges),
-framework:arr(C.framework),t2:tab(C.t2)+w(C.t2cap),strat:arr(C.strat),agenda:arr(C.agenda),trends:arr(C.trends),impl:arr(C.impl),concl:arr(C.concl)};
-console.log(r);
-const p1=r.intro+r.method+r.t1+r.profile+r.fig1cap+r.qual+r.std+r.eth+r.f2+r.challenges;
-const p2=r.framework+r.t2+r.strat+r.agenda+r.trends+r.impl+r.concl;
-console.log('part1',p1,'part2',p2,'total',p1+p2);
+const T1CAP="Table 1. Health-system and diabetes indicators";
+const r=[
+['1.1',100,arr(C.intro)],['1.2',250,arr(C.method)],
+['1.3',470,w(T1CAP)+tab(C.t1)+arr(C.profile)+w(C.fig1cap)],
+['1.4a',170,arr(C.qual)],['1.4b',220,arr(C.std)],['1.4c',170,arr(C.eth)],
+['1.5',120,w(C.f2cap)+tab(C.f2)+arr(C.challenges)],
+['2.1',110,arr(C.framework)],['2.2',540,w(C.t2cap)+tab(C.t2)+arr(C.strat)],
+['2.3',130,arr(C.agenda)],['2.4',90,arr(C.trends)],['2.5',60,arr(C.impl)],['2.6',70,arr(C.concl)]];
+let tot=0;for(const [n,t,a] of r){tot+=a;console.log(n.padEnd(5),String(t).padStart(4),String(a).padStart(4),(a-t>0?'+':'')+(a-t));}
+console.log('total',tot);
+console.log('t1 table only',tab(C.t1),'t2 table only',tab(C.t2)+w(C.t2cap),'t2 prose',arr(C.strat));
