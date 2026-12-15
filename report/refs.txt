@@ -1,0 +1,36 @@
+Aekplakorn, W. et al. (2025) 'Diabetes trends and determinants among Thai adults from 2004 to 2020', *Scientific Reports*, 15. doi:10.1038/s41598-025-17619-5.
+Baethge, C., Goldbeck-Wood, S. and Mertens, S. (2019) 'SANRA: a scale for the quality assessment of narrative review articles', *Research Integrity and Peer Review*, 4:5. doi:10.1186/s41073-019-0064-8.
+Bista, B. et al. (2021) 'Prevalence of non-communicable disease risk factors and their determinants: results from STEPS survey 2019, Nepal', *PLoS ONE*, 16(7), e0253605. doi:10.1371/journal.pone.0253605.
+Campbell, M. et al. (2020) 'Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline', *BMJ*, 368, l6890. doi:10.1136/bmj.l6890.
+Cobiac, L.J. et al. (2024) 'Impact of the UK soft drinks industry levy on health and health inequalities', *PLoS Medicine*, 21(3), e1004371.
+Damschroder, L.J. et al. (2022) 'The updated Consolidated Framework for Implementation Research', *Implementation Science*, 17:75.
+Daniels, N. and Sabin, J. (2008) *Setting limits fairly*. 2nd edn. Oxford: Oxford University Press.
+Department of Health and Social Care (2025) *Fit for the future: 10 Year Health Plan for England*, CP 1350. London: HMSO.
+Diabetes UK (2025) *Diabetes statistics*. Available at: https://www.diabetes.org.uk (Accessed: [insert date]).
+Glasgow, R.E., Vogt, T.M. and Boles, S.M. (1999) 'Evaluating the public health impact of health promotion interventions: the RE-AIM framework', *American Journal of Public Health*, 89(9), pp. 1322–1327.
+Health Insurance Board, Government of Nepal (2023) *Annual report factsheet and executive summary 2022/23*. Kathmandu: Health Insurance Board.
+Hong, Q.N. et al. (2018) 'The Mixed Methods Appraisal Tool (MMAT) version 2018 for information professionals and researchers', *Education for Information*, 34(4), pp. 285–291. doi:10.3233/EFI-180221.
+Institute for Health Metrics and Evaluation (2025) *Financing Global Health 2025: cuts in aid and future outlook*. Seattle: IHME.
+Kotter, J.P. (1996) *Leading change*. Boston: Harvard Business School Press.
+Kruk, M.E. et al. (2018) 'High-quality health systems in the Sustainable Development Goals era: time for a revolution', *The Lancet Global Health*, 6(11), pp. e1196–e1252. doi:10.1016/S2214-109X(18)30386-3.
+Kutzin, J. (2013) 'Health financing for universal coverage and health system performance: concepts and implications for policy', *Bulletin of the World Health Organization*, 91(8), pp. 602–611.
+McManus, E. et al. (2022) 'Population level impact of the NHS Diabetes Prevention Programme on incidence of type 2 diabetes in England', *The Lancet Regional Health – Europe*, 19, 100420. doi:10.1016/j.lanepe.2022.100420.
+NCD Risk Factor Collaboration (2024) 'Worldwide trends in diabetes prevalence and treatment from 1990 to 2022', *The Lancet*, 404(10467), pp. 2077–2093. doi:10.1016/S0140-6736(24)02317-1.
+Office for Health Improvement and Disparities (2026) *Diabetes profile: statistical commentary, April 2026*. London: OHID.
+Office for National Statistics (2025) *Healthcare expenditure, UK Health Accounts: 2023 and 2024*. Newport: ONS.
+Rajatanavin, N. et al. (2022) 'Effective coverage of diabetes and hypertension: an analysis of Thailand's national insurance database 2016–2019', *BMJ Open*, 12(12), e066289. doi:10.1136/bmjopen-2022-066289.
+Roberts, M.J., Hsiao, W., Berman, P. and Reich, M.R. (2004) *Getting health reform right: a guide to improving performance and equity*. New York: Oxford University Press.
+Rogers, N.T. et al. (2023) 'Associations between trajectories of obesity prevalence in English primary school children and the UK soft drinks industry levy', *PLoS Medicine*, 20(1), e1004160.
+Shrestha, N. et al. (2020) 'Burden of diabetes and prediabetes in Nepal: a systematic review and meta-analysis', *Diabetes Therapy*, 11(9), pp. 1935–1946. doi:10.1007/s13300-020-00884-0.
+Shrestha, N. et al. (2022) 'Prevalence of diabetes mellitus and associated risk factors in Nepal', *BMJ Open*, 12(2), e060750. doi:10.1136/bmjopen-2022-060750.
+Tangcharoensathien, V. et al. (2018) 'Health systems development in Thailand: a solid platform for successful implementation of universal health coverage', *The Lancet*, 391(10126), pp. 1205–1223. doi:10.1016/S0140-6736(18)30198-3.
+Tangcharoensathien, V. et al. (2021) 'Co-production of evidence for policies in Thailand: from concept to action', *BMJ*, 372, m4669. doi:10.1136/bmj.m4669.
+United Nations General Assembly (2025) *Political declaration of the fourth high-level meeting on noncommunicable diseases and mental health*, A/RES/80/117, 15 December.
+Valabhji, J. et al. (2020) 'Early outcomes from the English NHS Diabetes Prevention Programme', *Diabetes Care*, 43(1), pp. 152–160. doi:10.2337/dc19-1425.
+Wasti, S.P. et al. (2023) 'Overcoming the challenges facing Nepal's health system during federalisation: an analysis of health system building blocks', *Health Research Policy and Systems*, 21:117. doi:10.1186/s12961-023-01033-2.
+West, M. et al. (2014) *Developing collective leadership for health care*. London: The King's Fund.
+World Health Organization (2013) *Global action plan for the prevention and control of noncommunicable diseases 2013–2020*. Geneva: WHO. (Extended to 2030 by decision WHA72(11), 2019.)
+World Health Organization (2022) *First-ever global coverage targets for diabetes adopted at the 75th World Health Assembly*, 28 May. Geneva: WHO.
+World Health Organization (2024) *Tackling NCDs: best buys and other recommended interventions for the prevention and control of noncommunicable diseases*. 2nd edn. Geneva: WHO.
+World Health Organization (2025) *WHO updates list of essential medicines to include key cancer, diabetes treatments*, 5 September. Geneva: WHO.
+Yan, L.D. et al. (2020) 'Universal coverage but unmet need: national and regional estimates of attrition across the diabetes care continuum in Thailand', *PLoS ONE*, 15(1), e0226286.
