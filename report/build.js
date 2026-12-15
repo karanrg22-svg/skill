@@ -59,6 +59,22 @@ refs.forEach(r=>{
  body.push(new Paragraph({spacing:{after:80},indent:{left:360,hanging:360},children:m.flatMap((t,i)=>hl(t,{italics:i%2==1,size:20}))}));
 });
 
+add(new Paragraph({children:[new d.PageBreak()]}));
+add(new Paragraph({heading:HeadingLevel.HEADING_1,children:[new TextRun("Appendix A: Evidence appraisal (supplementary)")]}));
+add(new Paragraph({spacing:{after:120},children:[new TextRun({text:"Mixed Methods Appraisal Tool, version 2018 (Hong et al., 2018). Both screening questions (clear research question; data able to address it) were met by all four studies. Criteria met are out of five; no overall score is calculated. Ratings are the author's judgement from the full texts.",size:19})]}));
+add(table({head:["Study","Design category","Criteria met","Main limitation noted","How it affected my use"],rows:[
+["Aekplakorn et al. (2025)","Quantitative descriptive (survey)","5 of 5","Single fasting glucose, no HbA1c; control defined as <130 mg/dL on treatment","Used for the 2020 cascade; not compared directly with the <183 mg/dL threshold in Yan et al. (2020)"],
+["Yan et al. (2020)","Quantitative descriptive (survey)","4 of 5 (nonresponse unclear)","15,663 of 22,095 adults analysed; no response rate; self-reported screening and diagnosis; lenient control threshold (<183 mg/dL)","Used for the 2014 cascade; retention shown as indicative; staff and facility associations treated as cross-sectional"],
+["Shrestha et al. (2022)","Quantitative descriptive (survey)","5 of 5","Cross-sectional; no diet or physical activity data","Used for the 8.5% prevalence (adults 20+, 2016–18); it does not report the cascade"],
+["Wasti et al. (2023)","Qualitative (interviews and workshops)","4 of 5 (coherence unclear)","Pre-set building-block themes; three of seven provinces; no patient participants","Used for stakeholder views on tiers, roles, data and procurement; not for NCD-specific claims"],
+["Shrestha et al. (2020)","Systematic review and meta-analysis (MMAT not applicable)","n/a","I² = 97%; only two nationwide studies; half of studies good quality on Newcastle–Ottawa scale; no sensitivity analysis excluding poor-quality studies","Used as an indicative range, not a point estimate; control is among treated people"]]},[1450,1500,1050,2700,2598],15));
+add(new Paragraph({spacing:{before:300},heading:HeadingLevel.HEADING_1,children:[new TextRun("Appendix B: Cascade-retention worksheet (supplementary)")]}));
+add(new Paragraph({spacing:{after:120},children:[new TextRun({text:"Indicative retention ratios, calculated from published estimates with differing denominators and definitions; they are not precise and should not be multiplied across rows.",size:19})]}));
+add(table({head:["Country and year","Aware or diagnosed (%)","Treated (%)","Controlled (%)","Treated ÷ aware","Controlled ÷ treated","Definition notes"],rows:[
+["Thailand 2014 (Yan et al., 2020)","34.0","33.3","26.0","98%","78%","Survey; % of people with diabetes; control = fasting glucose <183 mg/dL"],
+["Thailand 2020 (Aekplakorn et al., 2025)","62.8","42.9","20.5","68%","48%","Survey; control = on medication with fasting glucose <130 mg/dL, among all with diabetes"],
+["Nepal pooled (Shrestha et al., 2020)","52.7","45.3","36.7 (among treated)","86%","Already among treated","Meta-analysis; I² = 97%; do not treat as exact"],
+["England (OHID, 2026)","n/a","n/a","45.2 met all three targets","n/a","n/a","Composite; different construct; shown separately"]]},[1650,1000,800,1100,900,1100,2748],15));
 const doc=new Document({
  styles:{default:{document:{run:{font:F,size:22}}},paragraphStyles:[
   {id:"Title",name:"Title",basedOn:"Normal",run:{font:F,size:32,bold:true},paragraph:{spacing:{before:0,after:200}}},
