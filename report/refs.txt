@@ -15,6 +15,7 @@ Kotter, J.P. (1996) *Leading change*. Boston: Harvard Business School Press.
 Kruk, M.E. et al. (2018) 'High-quality health systems in the Sustainable Development Goals era: time for a revolution', *The Lancet Global Health*, 6(11), pp. e1196–e1252. doi:10.1016/S2214-109X(18)30386-3.
 Kutzin, J. (2013) 'Health financing for universal coverage and health system performance: concepts and implications for policy', *Bulletin of the World Health Organization*, 91(8), pp. 602–611.
 McManus, E. et al. (2022) 'Population level impact of the NHS Diabetes Prevention Programme on incidence of type 2 diabetes in England', *The Lancet Regional Health – Europe*, 19, 100420. doi:10.1016/j.lanepe.2022.100420.
+Ministry of Health and Population, Government of Nepal (n.d.) *Nepal National Health Accounts technical report* [confirm exact title, year and URL before submitting]. Kathmandu: Government of Nepal.
 NCD Risk Factor Collaboration (2024) 'Worldwide trends in diabetes prevalence and treatment from 1990 to 2022', *The Lancet*, 404(10467), pp. 2077–2093. doi:10.1016/S0140-6736(24)02317-1.
 Office for Health Improvement and Disparities (2026) *Diabetes profile: statistical commentary, April 2026*. London: OHID.
 Office for National Statistics (2025) *Healthcare expenditure, UK Health Accounts: 2023 and 2024*. Newport: ONS.
@@ -30,7 +31,8 @@ Valabhji, J. et al. (2020) 'Early outcomes from the English NHS Diabetes Prevent
 Wasti, S.P. et al. (2023) 'Overcoming the challenges facing Nepal's health system during federalisation: an analysis of health system building blocks', *Health Research Policy and Systems*, 21:117. doi:10.1186/s12961-023-01033-2.
 West, M. et al. (2014) *Developing collective leadership for health care*. London: The King's Fund.
 World Health Organization (2013) *Global action plan for the prevention and control of noncommunicable diseases 2013–2020*. Geneva: WHO. (Extended to 2030 by decision WHA72(11), 2019.)
-World Health Organization (2022) *First-ever global coverage targets for diabetes adopted at the 75th World Health Assembly*, 28 May. Geneva: WHO.
+World Health Organization (2022a) *First-ever global coverage targets for diabetes adopted at the 75th World Health Assembly*, 28 May. Geneva: WHO.
+World Health Organization (2022b) *Global Health Expenditure Database*. Geneva: WHO. Available at: https://apps.who.int/nha/database (Accessed: [insert date]).
 World Health Organization (2024) *Tackling NCDs: best buys and other recommended interventions for the prevention and control of noncommunicable diseases*. 2nd edn. Geneva: WHO.
 World Health Organization (2025) *WHO updates list of essential medicines to include key cancer, diabetes treatments*, 5 September. Geneva: WHO.
 Yan, L.D. et al. (2020) 'Universal coverage but unmet need: national and regional estimates of attrition across the diabetes care continuum in Thailand', *PLoS ONE*, 15(1), e0226286.
