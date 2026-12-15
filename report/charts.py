@@ -50,7 +50,7 @@ for it in zin.infolist():
     if it.filename=="word/document.xml":
         t=d.decode()
         m=re.search(r'<w:p>(?:(?!<w:p>).)*?@@FIG1@@.*?</w:p>',t,re.S); assert m
-        p=lambda i,cy,rid:f'<w:p><w:pPr><w:keepNext/><w:jc w:val="center"/><w:spacing w:before="120" w:after="40"/></w:pPr><w:r>{inline(rid,i,cy,alts[i-1])}</w:r></w:p>'
+        p=lambda i,cy,rid:f'<w:p><w:pPr><w:keepNext/><w:spacing w:before="120" w:after="40"/><w:jc w:val="center"/></w:pPr><w:r>{inline(rid,i,cy,alts[i-1])}</w:r></w:p>'
         t=t[:m.start()]+p(1,2500000,"rIdChart1")+p(2,2100000,"rIdChart2")+t[m.end():]
         if 'xmlns:wp=' not in t[:2000]: raise SystemExit("no wp ns")
         d=t.encode()
