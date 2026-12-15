@@ -6,7 +6,8 @@ const F="Arial";
 let words=0;const wc=s=>s.trim().split(/\s+/).filter(Boolean).length;
 const cnt=s=>{words+=wc(s);return s;};
 const H=(t,l)=>new Paragraph({heading:l,children:[new TextRun(cnt(t))]});
-const P=(t,o={})=>new Paragraph({spacing:{after:120,line:276},alignment:AlignmentType.LEFT,...o,children:[new TextRun({text:cnt(t),italics:o.i,size:o.size})]});
+const hl=(t,o={})=>t.split(/(\[[^\]]*\])/).filter(Boolean).map(x=>new TextRun({text:x,italics:o.italics,size:o.size,shading:/^\[/.test(x)?{type:ShadingType.CLEAR,fill:"FFFF00",color:"auto"}:undefined}));
+const P=(t,o={})=>new Paragraph({spacing:{after:120,line:276},alignment:AlignmentType.LEFT,...o,children:hl(cnt(t),{italics:o.i,size:o.size})});
 const bd={style:BorderStyle.SINGLE,size:4,color:"999999"};
 const borders={top:bd,bottom:bd,left:bd,right:bd};
 function table(t,widths,fs=17){
@@ -27,9 +28,10 @@ add(H("Part 1: Research report",HeadingLevel.HEADING_1));
 add(H("1.1 Introduction",HeadingLevel.HEADING_2),...C.intro.map(t=>P(t)));
 add(H("1.2 Methodology and researcher position",HeadingLevel.HEADING_2),...C.method.map(t=>P(t)));
 add(H("1.3 Country profiles and comparison",HeadingLevel.HEADING_2));
+add(...C.profile.slice(0,2).map(t=>P(t)));
 add(cap("Table 1. Health-system and diabetes indicators"));
 add(table(C.t1,[1500,2500,2500,2500]),note(C.t1.note));
-add(...C.profile.map(t=>P(t)));
+add(...C.profile.slice(2).map(t=>P(t)));
 add(new Paragraph({children:[new TextRun("@@FIG1@@")]}));
 add(new Paragraph({spacing:{after:160},children:[new TextRun({text:cnt(C.fig1cap),italics:true,size:17})]}));
 add(H("1.4 Critical analysis",HeadingLevel.HEADING_2));
@@ -54,7 +56,7 @@ add(new Paragraph({heading:HeadingLevel.HEADING_1,children:[new TextRun("Referen
 const refs=fs.readFileSync('refs.txt','utf8').split('\n').filter(Boolean);
 refs.forEach(r=>{
  const m=r.split('*');
- body.push(new Paragraph({spacing:{after:80},indent:{left:360,hanging:360},children:m.map((t,i)=>new TextRun({text:t,italics:i%2==1,size:20}))}));
+ body.push(new Paragraph({spacing:{after:80},indent:{left:360,hanging:360},children:m.flatMap((t,i)=>hl(t,{italics:i%2==1,size:20}))}));
 });
 const doc=new Document({
  styles:{default:{document:{run:{font:F,size:22}}},paragraphStyles:[
