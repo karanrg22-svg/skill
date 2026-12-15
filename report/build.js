@@ -11,12 +11,12 @@ const bd={style:BorderStyle.SINGLE,size:4,color:"999999"};
 const borders={top:bd,bottom:bd,left:bd,right:bd};
 function table(t,widths,fs=17){
  const tot=widths.reduce((a,b)=>a+b,0);
- const cell=(txt,w,head)=>new TableCell({width:{size:w,type:WidthType.DXA},borders,margins:{top:50,bottom:50,left:80,right:80},
+ const cell=(txt,w,head,kn=true)=>new TableCell({width:{size:w,type:WidthType.DXA},borders,margins:{top:50,bottom:50,left:80,right:80},
   shading:head?{type:ShadingType.CLEAR,fill:"DCE6F1",color:"auto"}:undefined,
-  children:[new Paragraph({children:[new TextRun({text:cnt(txt),bold:head,size:fs})]})]});
+  children:[new Paragraph({keepNext:kn,keepLines:true,children:[new TextRun({text:cnt(txt),bold:head,size:fs})]})]});
  return new Table({width:{size:tot,type:WidthType.DXA},columnWidths:widths,rows:[
   new TableRow({tableHeader:true,children:t.head.map((h,i)=>cell(h,widths[i],true))}),
-  ...t.rows.map(r=>new TableRow({cantSplit:true,children:r.map((c,i)=>cell(c,widths[i],false))}))]});
+  ...t.rows.map((r,ri)=>new TableRow({cantSplit:true,children:r.map((c,i)=>cell(c,widths[i],false,ri<t.rows.length-1))}))]});
 }
 const cap=t=>new Paragraph({spacing:{before:160,after:80},keepNext:true,children:[new TextRun({text:cnt(t),bold:true,size:19})]});
 const note=t=>new Paragraph({spacing:{before:60,after:160},children:[new TextRun({text:cnt(t),italics:true,size:17})]});
