@@ -4,7 +4,7 @@ C.intro = [
 ];
 C.method = [
 "I used a narrative synthesis with comparative case design, following SANRA principles (Baethge et al., 2019) and SWiM reporting (Campbell et al., 2020), because designs and definitions prevented pooling.",
-"I searched PubMed/MEDLINE, Scopus and Google Scholar using: diabetes AND (cascade OR \"effective coverage\" OR \"health system\") AND (England OR Thailand OR Nepal), between [insert search dates], plus World Health Organization (WHO), ONS, OHID, Nepal's health ministry and insurance board, and IHME sources. I included peer-reviewed or official, national or system-level English sources from 2010 to 2026, with older ones only for theory.",
+"I searched PubMed/MEDLINE, Scopus and Google Scholar using: diabetes AND (cascade OR \"effective coverage\" OR \"health system\") AND (England OR Thailand OR Nepal), on 15 December 2026, plus World Health Organization (WHO), ONS, OHID, Nepal's health ministry and insurance board, and IHME sources. I included peer-reviewed or official, national or system-level English sources from 2010 to 2026, with older ones only for theory.",
 "Primary studies were appraised with the Mixed Methods Appraisal Tool (Hong et al., 2018); heterogeneity was flagged (I² = 97% in Nepal's pooled estimates; Shrestha et al., 2020). I extracted identical indicators per country, coded them to control knobs (Roberts et al., 2004), quality domains (Kruk et al., 2018) and WHO's (2007) building blocks, and calculated stage-to-stage cascade retention (stage n ÷ stage n−1). Evidence was mapped to Figure 2 challenges, then S1–S4. Only published data were used, so no ethical approval was needed.",
 "Limitations: unharmonised definitions, sparse Nepal provincial data, a single reviewer and English-language restriction. As a Nepal-based researcher, I applied identical extraction rules to all three countries to limit familiarity bias, and sought disconfirming evidence on Nepal as on England.",
 "Generative AI (Claude) was used for planning, source suggestions and proofreading; all sources were located and read by me, all analysis and wording are my own, and a record of use is available on request."
@@ -19,7 +19,7 @@ C.t1 = {
 "rows": [
 [
 "System and financing",
-"Tax-funded NHS; 11.1% GDP, 2024 (ONS, 2025)",
+"Tax-funded NHS; UK spending 11.1% GDP, 2024 (ONS, 2025)",
 "Tax-funded universal coverage since 2002 (Tangcharoensathien et al., 2018)",
 "Out-of-pocket 54%, 2020 (World Health Organization, 2022b); 24.7% insured (Health Insurance Board, 2023)"
 ],
@@ -57,9 +57,9 @@ C.t1 = {
 "note": "Definitions and years differ; figures are indicative, not like-for-like."
 };
 C.profile = [
-"Financing model does not predict cascade performance. England funds the NHS from taxation (11.1% of GDP in 2024), Thailand has purchased care through tax-financed coverage since 2002, and Nepal expanded insurance to 24.7% while out-of-pocket payments rose from 54% in 2020 to 59.4% in 2023 (World Health Organization, 2022b; Ministry of Health and Food Safety, 2026). England's 10 Year Health Plan moves resources to community and digital care (DHSC, 2025).",
-"Delivery models diverge. England's integrated care systems (ICSs) commission primary-care-led services; Thailand relies on district networks; Nepal provides free basic services through local governments, using PEN (Package of Essential NCD interventions) protocols (Wasti et al., 2023).",
-"Leadership struggles differ. England's challenge is aligning system leaders with national targets. Thailand's participatory model built reform legitimacy but did not by itself secure effective coverage (Rajatanavin et al., 2022). Nepal's federation creates many leaders but unclear NCD accountability (Thapa et al., 2019; Wasti et al., 2023).",
+"Financing model does not predict cascade performance. England funds the NHS from taxation (UK spending 11.1% of GDP, 2024), Thailand has purchased care through tax-financed coverage since 2002, and Nepal expanded insurance to 24.7% while out-of-pocket payments rose from 54% in 2020 to 59.4% in 2023 (World Health Organization, 2022b; Ministry of Health and Food Safety, 2026). England's 10 Year Health Plan moves resources to community and digital care (DHSC, 2025).",
+"Delivery diverges. England's integrated care systems (ICSs) commission primary-care-led services; Thailand relies on district networks; Nepal provides free basic services through local governments, using PEN (Package of Essential NCD interventions) protocols (Wasti et al., 2023).",
+"Leadership struggles differ. England's challenge is aligning system leaders with national targets. Thailand's participatory model built reform legitimacy but did not secure effective coverage (Rajatanavin et al., 2022). Nepal's federation creates many leaders but unclear NCD accountability (Thapa et al., 2019; Wasti et al., 2023).",
 "Burden estimates differ: Nepal's 8.5% covers adults aged 20 or over in 2016–18, whereas STEPS 2019 reported 5.8% raised blood glucose at ages 15–69 (Bista et al., 2021). Figure 1 shows retention. In 2014, 98% of aware Thai people were treated and 78% of those treated were controlled, using a lenient fasting-glucose threshold (<183 mg/dL) (Yan et al., 2020). By 2020, 68% of aware people were treated and 48% of those treated were controlled, under a stricter threshold (<130 mg/dL), so years are not comparable (Aekplakorn et al., 2025). Nepal retained 86% from awareness to treatment, but only 52.7% were aware and 36.7% of treated people were controlled (Shrestha et al., 2020). Thailand loses people mainly at detection, Nepal at every stage, and England, whose composite measure is not comparable, is best read through target attainment. All ratios are indicative."
 ];
 C.fig1cap_old = "Figure 1. (A) Diabetes care cascade indicators and (B) derived stage-to-stage retention, Thailand and Nepal. Source: author's calculations from Yan et al. (2020), Aekplakorn et al. (2025; control from supplementary Table S3) and Shrestha et al. (2020). Definitions differ; England (45.2% met all three targets) is not comparable.";
